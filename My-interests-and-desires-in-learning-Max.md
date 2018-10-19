@@ -33,7 +33,7 @@ Use Max like a 4-track (or 999-track)
 ## Random access
 Loop and sequence parts of recorded material
 ## Varispeed
-Record at different speeds like the best, funnest 4-tracks
+Record to and play from disk at different speeds like the best, funnest 4-tracks
 
 # Filters
 ## Biquad
