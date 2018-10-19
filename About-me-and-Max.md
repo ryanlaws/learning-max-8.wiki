@@ -19,6 +19,7 @@ This was, and probably still is, my favorite object in Max. There's so much you 
 - Metronomes
 - Waveshaping
 - Phasing tricks
+
 Of course almost all of these require other objects to be interesting but `phasor~` is the backbone.
 
 ## `buffer~`
