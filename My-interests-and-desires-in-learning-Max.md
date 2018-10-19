@@ -15,8 +15,8 @@ Divide samples into single-cycle loops and transition between them
 
 # Phrase sequencing
 Sequence with phrases instead of longer patterns
-## Record arbitrary events into phrases
-Jam and store arbitrary timing instead of putting things on a grid
+## Record events into phrases
+Jam and store notes and tweaks with natural, arbitrary timing instead of forcing into a grid
 ## Phrase manipulation
 Change speed, duration, pitch, feel, & c. locally instead of globally
 ## Extract & use timing from samples
