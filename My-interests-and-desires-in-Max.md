@@ -1,0 +1,48 @@
+# Sampling
+Import or record samples and play them back in interesting ways
+## Chopping (a la MPC)
+Select arbitrary start/stop/loop points and play them back in style
+## Crossfading start and end points
+Avoid/correct the buzzing/clicking artifacts in loop point modulation
+## Aliasing
+Create and exploit aliasing artifacts (downsampling/quantization). Tune the aliasing to create phasing, etc.
+## Envelope automation
+Make new sounds by modulating all available parameters. Bring in friends (amp, pan, filter, delay) and modulate them with the same system to make things more interesting.
+## Resampling/live sampling
+Print interesting configurations to concrete recordings. Blur the line between sampling and delay.
+## Easy wavetables/transwaves
+Divide samples into single-cycle loops and transition between them
+
+# Phrase sequencing
+Sequence with phrases instead of longer patterns
+## Phrase manipulation
+Change speed, duration, pitch, feel, & c. locally instead of globally
+## Extract & use timing from samples
+Steal the groove (skeleton), replace the sounds (meat)
+## MPC 
+Play back phrases in a pad-bashing trance. Extract timing from good parts. Create more phrases. Rinse repeat.
+## Husbandry
+Morph phrases to create new ones
+## Editing (simple)
+Extract pithy bits of longer phrases to make shorter, tighter, more generally useful phrases.
+
+# Recording
+Use Max like a 4-track (or 999-track)
+## Random access
+Loop and sequence parts of recorded material
+## Varispeed
+Record at different speeds like the best, funnest 4-tracks
+
+# Filters
+## Biquad
+Master it. Morph for days.
+## Parametric EQ
+Cut or boost surgically precise notches or wide bands. Morph between them. Use in delay lines for dub action.
+## Crossover
+Mix the lows from this with the highs from that
+
+# Delays
+## Reverb
+Create parametric, morphable spaces 
+## Sequenced delays
+Sequence delay time slopes to create melodies
