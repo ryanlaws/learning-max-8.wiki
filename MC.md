@@ -41,10 +41,6 @@ Steps instance values from `x` in increments of `y`
 Steps instance `attribute-name` values from `x` in increments of `y`
 ## `scaledexponential y x`
 Sets instance values to exponential range but "scales the output by the channel index". For reasons I have yet to understand, negative `y` values yield larger numbers than positive `y` values, at least when `x` is 100.
-## `setvalue n x`
-Set value of instance `n` to `x`. If `n` is 0, set every instances' value to `x` - this has the same effect has sending `x` directly to the object.
-## `setvalue n attribute-name x`  
-Set value of attribute `attribute-name` of instance `n` to `x`. If `n` is 0, set every instances' value for `attribute-name` to `x`.
 ## `spread x y`
 Evenly spread distance from `x` to `y` across instances' values, including `x` but excluding `y`.
 ## `spreadexclusive x y`
@@ -58,9 +54,11 @@ Evenly spread distance from `x` to `y` across instances' values, including `x` a
 ## `subharmonic y x`
 Set instance values to undertones. Classic undertone series when `y` is 1. All frequencies equal when `y` is 0. Other values scale based on these but in ways I don't totally understand - integer values look reasonable, though.
 
-
 # Controlling specific instances
-**TODO**
+## `setvalue n x`
+Set value of instance `n` to `x`. If `n` is 0, set every instances' value to `x` - this has the same effect has sending `x` directly to the object.
+## `setvalue n attribute-name x`  
+Set value of attribute `attribute-name` of instance `n` to `x`. If `n` is 0, set every instances' value for `attribute-name` to `x`.
 
 # Debugging and monitoring
 `jit.cellblock` (the "spreadsheet") seems to be the way to go for monitoring smaller aggregate sets. You can plug an aggregate signal into it and it shows their values in a grid. It's probably less useful for bigger sets.
