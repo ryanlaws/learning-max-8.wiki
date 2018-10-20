@@ -7,7 +7,7 @@ Apparently this functionality is just a wrapper around a lot of the existing obj
 - Granular synthesis
 - Wavetable synthesis
 
-An existing MC instance receiving one of these messages will just take that shape, no other reconfiguration needed. That means you can easily switch between ways of arranging those instances. So you can have a Karpluss-Strong resonator that turns into a chorus, that turns into a reverb. Probably the best use I can make of this wiki page is to enumerate those messages (TODO). 
+An existing MC instance receiving one of these messages will just take that shape, no other reconfiguration needed. That means you can easily switch between ways of arranging those instances. So you can have a Karpluss-Strong resonator that turns into a chorus, that turns into a reverb. Probably the best use I can make of this wiki page is to enumerate those messages (**TODO**). 
 
 Some comments on YouTube indicated that not all objects have wrapped versions, but so far I've found one for every object I care about. 
 
