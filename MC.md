@@ -12,6 +12,8 @@ An existing MC instance receiving one of these messages will just take that shap
 Some comments on YouTube indicated that not all objects have wrapped versions, but so far I've found one for every object I care about. 
 
 # Aggregate control messages
+**TODO**
 # Controlling specific instances
+**TODO**
 # Debugging and monitoring
 `jit.cellblock` (the "spreadsheet") seems to be the way to go for monitoring smaller aggregate sets. You can plug an aggregate signal into it and it shows their values in a grid. It's probably less useful for bigger sets.
