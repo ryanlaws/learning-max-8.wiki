@@ -24,3 +24,5 @@ Throttles messages to a fixed interval. Could be handy for simple quantizing. Th
 Signal triggered `line~`. Docs say it's based on linked list instead of array like `line~`, which allows random access of individual points. In other words, you can set the individual points without having to re-declare the whole list. You can also delete nodes. 
 
 It has a couple modes that allow you to either look up the line index from the signal or trigger the whole envelope (like a gate/trigger signal).
+
+I found this thing via Help > Examples > sequencing-looping > audio-rate-sequencing-looping > 3-two-metronomes . There's some more good stuff in that folder related to conversion from signals to messages.
