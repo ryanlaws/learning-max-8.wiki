@@ -1,3 +1,12 @@
+# `+=~`
+Signal accumulator. Obviously, big values are going to blow it up in a hurry. This could be very handy for delay line or sample buffer scrubbing because it collapses the slope into one value.
+
+# `delta~`
+Provides a moving delta between subsequent samples. Handy for signal triggers and could be used for slope tricks (e.g. getting pitch values based on smooth changes to delay time). I have a feeling this could provide some fun tricks with `+=~`.
+
+# `line~`
+Make line segments. I thought I understood this one but it does funny things with messages I don't understand. Also, I don't remember whether this is the curvy one or if there's a different object for that.
+
 # `pipe`
 Delays numbers, lists of numbers, or symbols. Its help patcher's "lists" tab has an interesting use of 2 `multislider`s. 
 
@@ -5,5 +14,13 @@ If you use it with a list, you have to specify each element's type (i.e. float o
 
 Its right inlet accepts transport units (bars, beats, etc.) which seems particularly handy for quantizing.  
 
+# `sah~`
+Sample and hold. Right side is trigger input.
+
 # `speedlim`
 Throttles messages to a fixed interval. Could be handy for simple quantizing. The `tapin~` help patcher's "avoiding-clicks" tab uses this to throttle delay time messages.
+
+# `zigzag~`
+Signal triggered `line~`. Docs say it's based on linked list instead of array like `line~`, which allows random access of individual points. In other words, you can set the individual points without having to re-declare the whole list. You can also delete nodes. 
+
+It has a couple modes that allow you to either look up the line index from the signal or trigger the whole envelope (like a gate/trigger signal).
