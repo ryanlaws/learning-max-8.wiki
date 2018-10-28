@@ -4,6 +4,9 @@ Signal accumulator. Obviously, big values are going to blow it up in a hurry. Th
 # `delta~`
 Provides a moving delta between subsequent samples. Handy for signal triggers and could be used for slope tricks (e.g. getting pitch values based on smooth changes to delay time). I have a feeling this could provide some fun tricks with `+=~`.
 
+# `deltaclip~`
+Clips the slope between a minimum and maximum, which are set via floats only. Kind of nuts because you can have a positive minimum or negative maximum which turns it into an accumulator.
+
 # `line~`
 Make line segments. I thought I understood this one but it does funny things with messages I don't understand. Also, I don't remember whether this is the curvy one or if there's a different object for that.
 
