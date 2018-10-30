@@ -1,11 +1,22 @@
 # `+=~`
 Signal accumulator. Obviously, big values are going to blow it up in a hurry. This could be very handy for delay line or sample buffer scrubbing because it collapses the slope into one value.
 
+# `change`
+
+# `change~`
+Tells you signal direction: -1, 0, or 1. It's like the return value of a custom sorter, but it's comparing between the previous and last sample. I can't think of what I would use this for yet, but it seems useful. I have a feeling there will be a use case where this is exactly what I want.
+
+# `click~`
+Creates an impulse on bang. I'm not sure how long it is. This is great for resetting a `+=~` via its right inlet.  
+
 # `delta~`
 Provides a moving delta between subsequent samples. Handy for signal triggers and could be used for slope tricks (e.g. getting pitch values based on smooth changes to delay time). I have a feeling this could provide some fun tricks with `+=~`.
 
 # `deltaclip~`
 Clips the slope between a minimum and maximum, which are set via floats only. Kind of nuts because you can have a positive minimum or negative maximum which turns it into an accumulator.
+
+# `edge~`
+Bangs on zero to non-zero or vice versa. This seems less useful than some of the related objects like `clip~` because it outputs bangs instead of signals.
 
 # `line~`
 Make line segments. I thought I understood this one but it does funny things with messages I don't understand. Also, I don't remember whether this is the curvy one or if there's a different object for that.
@@ -17,8 +28,14 @@ If you use it with a list, you have to specify each element's type (i.e. float o
 
 Its right inlet accepts transport units (bars, beats, etc.) which seems particularly handy for quantizing.  
 
+# `rampsmooth~`
+Takes an input signal in the left inlet, an int for rise time in the middle inlet, and another int for fall time in the right outlet, and outputs a linearly slewed signal. A lot like `slide~` but linear. I'm not sure why this takes ints while `slide~` takes floats, but apparently the ints represent samples and that probably has something to do with it. 
+
 # `sah~`
 Sample and hold. Right side is trigger input.
+
+# `slide~`
+This is my kind of slew. Takes an input signal in the left inlet, a float for rise time in the middle inlet, and another float for fall time in the right outlet, and outputs a logarithmically slewed signal. Only bummer is you can't use signals for the times. 
 
 # `speedlim`
 Throttles messages to a fixed interval. Could be handy for simple quantizing. The `tapin~` help patcher's "avoiding-clicks" tab uses this to throttle delay time messages.
