@@ -2,9 +2,13 @@
 Signal accumulator. Obviously, big values are going to blow it up in a hurry. This could be very handy for delay line or sample buffer scrubbing because it collapses the slope into one value.
 
 # `change`
+Can report the direction a float/int is changing and filter out repetitions. Has a few modes, set by arguments: 
+* default (no arguments or `0`): filters out repetitions, sends a 1 out the middle outlet for zero-to-nonzero, and sends a 1 out the right outlet for nonzero-to-zero.
+* `-`: Outputs a 1 out the left outlet when input decreases
+* `+`: Outputs a 1 out the left outlet when input increases  
 
 # `change~`
-Tells you signal direction: -1, 0, or 1. It's like the return value of a custom sorter, but it's comparing between the previous and last sample. I can't think of what I would use this for yet, but it seems useful. I have a feeling there will be a use case where this is exactly what I want.
+Reports signal direction: -1, 0, or 1. It's like the return value of a custom sorter, but it's comparing between the previous and last sample. I can't think of what I would use this for yet, but it seems useful. I have a feeling there will be a use case where this is exactly what I want.
 
 # `click~`
 Creates an impulse on bang. I'm not sure how long it is. This is great for resetting a `+=~` via its right inlet.  
