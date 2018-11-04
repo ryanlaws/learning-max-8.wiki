@@ -15,6 +15,8 @@ Divide samples into single-cycle loops and transition between them
 
 # Phrase sequencing
 Sequence with phrases instead of longer patterns
+## Arbitrary events
+Work with named parameters instead of numbers
 ## Record events into phrases
 Jam and store notes and tweaks with natural, arbitrary timing instead of forcing into a grid
 ## Phrase manipulation
@@ -48,3 +50,19 @@ Mix the lows from this with the highs from that
 Create parametric, morphable spaces 
 ## Sequenced delays
 Sequence delay time slopes to create melodies
+
+# FM Synthesis
+## Dynamic envelopes
+Set envelope segments/nodes (amplitudes, times, ramps, etc.)
+## Dynamic routing
+Dynamically route between operators, including feedback
+## Operator groups
+Treat multiple operators as one (frequency ratios/offsets, envelope times), make sub-patching and reuse easier
+### Additive operators
+Create 
+## Frequency offset sequencing
+Rhythmic beating
+## Wavetable
+Easily use non-sine waves, transition smoothly (crossfade) between waveforms while phase modulating
+## Phase offsets
+Create unison effects and expand stereo width using multiple instances of an oscillator with the same parameters besides phase
