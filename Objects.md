@@ -22,6 +22,9 @@ Clips the slope between a minimum and maximum, which are set via floats only. Ki
 # `edge~`
 Bangs on zero to non-zero or vice versa. This seems less useful than some of the related objects like `clip~` because it outputs bangs instead of signals.
 
+# `groove~`
+Loop samples. I haven't actually used this but a bunch of handy stuff was added for Max 7. The interpolation options seem particularly interesting. 
+
 # `line~`
 Make line segments. I thought I understood this one but it does funny things with messages I don't understand. Also, I don't remember whether this is the curvy one or if there's a different object for that.
 
@@ -43,6 +46,9 @@ This is my kind of slew. Takes an input signal in the left inlet, a float for ri
 
 # `speedlim`
 Throttles messages to a fixed interval. Could be handy for simple quantizing. The `tapin~` help patcher's "avoiding-clicks" tab uses this to throttle delay time messages.
+
+# `waveform~`
+Graphical object that lets you view and edit a waveform in a `buffer~`. It could be a really useful way to select loops and slices. You can actually destructively edit. 
 
 # `zigzag~`
 Signal triggered `line~`. Docs say it's based on linked list instead of array like `line~`, which allows random access of individual points. In other words, you can set the individual points without having to re-declare the whole list. You can also delete nodes. 
