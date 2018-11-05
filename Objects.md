@@ -28,6 +28,9 @@ Loop samples. I haven't actually used this but a bunch of handy stuff was added 
 # `line~`
 Make line segments. I thought I understood this one but it does funny things with messages I don't understand. Also, I don't remember whether this is the curvy one or if there's a different object for that.
 
+# `opendialog`
+On bang, shows a file open dialog. When a file is selected, it sends the path out the left outlet. You can then prepend `import` to this on its way into a `buffer~` and it'll load that into the buffer. Saving this path off to, say, a `coll` could be a handy way to make playlists or sampler presets.
+
 # `pipe`
 Delays numbers, lists of numbers, or symbols. Its help patcher's "lists" tab has an interesting use of 2 `multislider`s. 
 
