@@ -8,6 +8,7 @@ Swiss army knife filter. Pretty simple, really, not sure why it confused me befo
 * a2: Coefficient for x[n - 2]
 * b1: Coefficient for y[n - 1]
 * b2: Coefficient for y[n - 2]
+
 I'm assuming x here is the input signal and y is the filter output. And the n is just a time index. And that "coefficient" just means what you multiply each of them by. But it might be a little fancier than that. Anyway you can do a lot with it. For most sane uses you probably wan to use `filtergraph~` and/or `filtercoeff~`.
 
 # `change`
