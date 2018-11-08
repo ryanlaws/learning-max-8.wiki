@@ -22,11 +22,23 @@ Clips the slope between a minimum and maximum, which are set via floats only. Ki
 # `edge~`
 Bangs on zero to non-zero or vice versa. This seems less useful than some of the related objects like `clip~` because it outputs bangs instead of signals.
 
+# `filtercoeff~`
+Does the same type of stuff as `filtergraph~` but without a GUI, and it can also take audio-rate signals. Sweet action!
+
+# `filtergraph~`
+Gives you a graph to draw filters on to create coefficients for `biquad~`. You select a filter type, and then you can set cutoff, gain, and Q via the inlets. Or you can just drag around the bars and stuff on the UI. It's a little awkward to set the values from the inlets but the UI is pretty quick and easy. 
+
+For a lot of the filter types (especially with high gain/Q), I don't see a really clear relationship between the values going in and coming out. I seem to remember trying to morph between values and blowing up the filter all over the place. Maybe this could be interesting though? With that `filtercoeff~` object, though, that's kind of a silly thing to do - you select a mode, and it take care of the rest for you. Computational expense and/or patch bulk of the UI are non-issues.
+
 # `groove~`
 Loop samples. I haven't actually used this but a bunch of handy stuff was added for Max 7. The interpolation options seem particularly interesting. 
 
 # `line~`
-Make line segments. I thought I understood this one but it does funny things with messages I don't understand. Also, I don't remember whether this is the curvy one or if there's a different object for that.
+Make a line segment or a series of them. It holds the last value. It defaults to maxing out at 129 points, but apparently you can change it.
+
+You have to tell it how long it's going to take every single time you send it a value, or it will be immediate, which confused me. That makes it kind of clunky because you either have to generate a list with `zl` et al, or use message boxes with compound lists.
+
+I remembered liking this before and I'm not into it this time around. `zigzag~` seems better suited to my tastes. It might edge out for certain applications with lists and bangs but `zigzag~` might have that covered too.
 
 # `opendialog`
 On bang, shows a file open dialog. When a file is selected, it sends the path out the left outlet. You can then prepend `import` to this on its way into a `buffer~` and it'll load that into the buffer. Saving this path off to, say, a `coll` could be a handy way to make playlists or sampler presets.
@@ -36,7 +48,10 @@ Delays numbers, lists of numbers, or symbols. Its help patcher's "lists" tab has
 
 If you use it with a list, you have to specify each element's type (i.e. float or int) in the object attributes, which gets annoying for long lists. The "advanced" tab of the help patcher provides a "DelayAnythingWithAnyLength" subpatcher containing a workaround using `coll`. I don't totally understand this subpatcher, though - it has a hacky-looking usage of a `counter`.
 
-Its right inlet accepts transport units (bars, beats, etc.) which seems particularly handy for quantizing.  
+Its right inlet accepts transport units (bars, beats, etc.) which seems particularly handy for quantizing.
+
+# `poke~`
+Write samples to a `buffer~` by index. Left inlet is value, middle is index, right is channel. Pretty simple!
 
 # `rampsmooth~`
 Takes an input signal in the left inlet, an int for rise time in the middle inlet, and another int for fall time in the right outlet, and outputs a linearly slewed signal. A lot like `slide~` but linear. I'm not sure why this takes ints while `slide~` takes floats, but apparently the ints represent samples and that probably has something to do with it. 
