@@ -30,6 +30,12 @@ Morph phrases to create new ones
 ## Editing (simple)
 Extract pithy bits of longer phrases to make shorter, tighter, more generally useful phrases.
 
+# CV Sequencing
+## Clock dividing
+Clock dividers are great for polyrhythms. I think they're pretty easy to do with `counter`. There's probably some equivalent signal-rate object. If not I could roll one. 
+## Binary counters
+Good enough for the Bitranger. Should be fun with samplers. Make a covox for the individual bits and then modulate it, make it sequence-able and provide a preset system. 
+
 # Recording
 Use Max like a 4-track (or 999-track)
 ## Random access
@@ -66,3 +72,10 @@ Rhythmic beating
 Easily use non-sine waves, transition smoothly (crossfade) between waveforms while phase modulating
 ## Phase offsets
 Create unison effects and expand stereo width using multiple instances of an oscillator with the same parameters besides phase
+
+# LFSRs
+I just love LFSRs. By which I don't necessarily mean a pure implementation. I'm cool with looped white noise too. I love the raspy flanging effects you get out of it and the nasty textures. 
+
+I think it would be cool to have a couple of these going on the same table of values, maybe with slightly different pitches, loop times. Maybe invert one of them. Maybe do some funky mixing of them, like multiplication or XOR. Could also modulate them as a pair for more interesting effects. Do things like bit depth or sample rate reduction.
+
+Could get some filters going and then you can get all your percussion and melodics from the same source. These things are great for hi hats and I think they're pretty OK for snares. And there's usually a lot of high frequency content so it'll sound great with low-pass filtering or EQ, maybe with a little dollop of resonance.
