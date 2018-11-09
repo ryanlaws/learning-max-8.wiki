@@ -1,0 +1,33 @@
+# Overview
+I love samplers. Working with samples is fun. But all samplers I've worked with have limitations that annoy me. Boring sequencers, narrow pitch parameters, frustrating slicing, poor loop control, not enough modulation, awkward voice structures. So I want to make a sampler that doesn't have those annoying limitations.
+
+# What I want to do with it
+I want to load samples (old jams, mostly) and mine them for sweet loops, one shots, and phrases. Then I want to play back layers of these immediately, without any switch in context, preferably controlled by drum pads or the like. Then I want to record 
+
+# How I want to do it
+I'm asking a lot of this thing so I'm going to have to develop it iteratively. Figuring out how to load old jams, slice them up in a very basic MPC-like way, and bash pads sounds like a great start. As I work with that I should get more ideas about how I want this to work. 
+
+
+# Ingredients
+- [ ] Load samples
+- [ ] Create slices
+- [ ] Play back slices
+- [ ] Associate slice data with a pad
+- [ ] Record sequences
+- [ ] Play back sequences
+- [ ] Save all data to disk
+- [ ] Load all data from disk
+
+# Extra credit
+- Modulate loop points (++ with crossfading)
+- Phase modulation (i.e. Yamaha FM with arbitrary samples)
+- Delay lines - echo, chorus, reverb, physical modeling, looping
+- Record to buffer
+- Resample into buffer
+- Use buffer as a delay line
+- Create new buffer from slices
+- Cross-modulate (e.g. ring) of slices
+- Sequence external MIDI
+- Record arbitrary event types (e.g. sample parameters, transport, tempo, looping, pad assignment)
+- Granular synthesis
+- Filters
