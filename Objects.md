@@ -1,6 +1,9 @@
 # `+=~`
 Signal accumulator. Obviously, big values are going to blow it up in a hurry. This could be very handy for delay line or sample buffer scrubbing because it collapses the slope into one value.
 
+# `%~`
+Modulo a signal. Yes, it takes floats. Combined with `-~` this could be useful for creating quantizers. 
+
 # `biquad~`
 Swiss army knife filter. Pretty simple, really, not sure why it confused me before:
 * a0: Coefficient for x[n]
