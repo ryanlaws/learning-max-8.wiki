@@ -13,9 +13,11 @@ At that point I should have some tracks!
 # How I want to do it
 I'm asking a lot of this thing so I'm going to have to develop it iteratively. Figuring out how to load old jams, slice them up in a very basic MPC-like way, and bash pads sounds like a great start. As I work with that I should get more ideas about how I want this to work. 
 
+I think this is a good fit for a "project", which I haven't worked with before. I think this will help manage encapsulation and all the various patches and sub-patches and reusable components I'm going to need.
 
 # Ingredients
 - [ ] Load samples
+- [ ] Get pad information from MIDI
 - [ ] Create slices
 - [ ] Play back slices
 - [ ] Associate slice data with a pad
@@ -27,6 +29,7 @@ I'm asking a lot of this thing so I'm going to have to develop it iteratively. F
 
 # Extra credit
 - Modulate loop points (++ with crossfading)
+- Map CCs to parameters
 - Phase modulation (i.e. Yamaha FM with arbitrary samples)
 - Delay lines - echo, chorus, reverb, physical modeling, looping
 - Record to buffer
