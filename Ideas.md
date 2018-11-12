@@ -56,6 +56,8 @@ Mix the lows from this with the highs from that
 Create parametric, morphable spaces 
 ## Sequenced delays
 Sequence delay time slopes to create melodies
+## Table-based
+Use tables for lo-fi delays and more read/write options (overdub, different read/write speeds, etc.) Might need to use oversampling for sample writes faster than 1:1. 
 
 # FM Synthesis
 ## Dynamic envelopes
